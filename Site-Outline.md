@@ -14,9 +14,13 @@
 ### SERVICES
 - video art installations
 - experiential video art for events/brand activations
-- motion graphics
+- live visuals
+- projection mapping
+- motion design
 - commissioned video art
 - creative direction & design
+- projection murals
+
 
 ### ABOUT
 - who holly is, what we do
