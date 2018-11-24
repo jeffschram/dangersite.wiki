@@ -13,13 +13,20 @@
 
 ### SERVICES
 - video art installations
-- experiential video art for events/brand activations
+- experiential
+- interactive
+- events
+- brand activations
 - live visuals
+- VJ performance
 - projection mapping
 - motion design
-- commissioned video art
+- commissions
 - creative direction & design
 - projection murals
+- outdoor
+- indoor
+
 
 
 ### ABOUT
